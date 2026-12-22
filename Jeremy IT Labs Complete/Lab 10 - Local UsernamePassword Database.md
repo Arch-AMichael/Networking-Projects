@@ -334,7 +334,7 @@ username ccnp secret 5 $1$mERr$NJdjwh5wX8Ia/X8aC4RIu.
 R1#
 ```
 ### 🖼️ Picture
-![[Pasted image 20261201002058.png]]
+![Pasted image 20261201002058](images/Pasted%20image%2020261201002058.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -354,4 +354,4 @@ R1#
       Yes they are
 
 ---
-**Previous:** [[Lab 09 - Inter-VLAN Routing (Routing on a Stick) - Troubleshooting 2]] | **Next:** [[Lab 11 - Message of the Day and Login Banners]]
+**Previous:** [Lab 09 - Inter-VLAN Routing (Routing on a Stick) - Troubleshooting 2](Lab%2009%20-%20Inter-VLAN%20Routing%20%28Routing%20on%20a%20Stick%29%20-%20Troubleshooting%202.md) | **Next:** [Lab 11 - Message of the Day and Login Banners](Lab%2011%20-%20Message%20of%20the%20Day%20and%20Login%20Banners.md)

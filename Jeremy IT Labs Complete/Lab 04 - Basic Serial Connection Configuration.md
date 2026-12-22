@@ -274,11 +274,11 @@ R1(config-if)#
 ```
 ### 🖼️ Picture
 
-![[Pasted image 20261127021240.png]]
-![[Pasted image 20261127021209.png]]
+![Pasted image 20261127021240](images/Pasted%20image%2020261127021240.png)
+![Pasted image 20261127021209](images/Pasted%20image%2020261127021209.png)
 
-![[Pasted image 20261127021223.png]]
-![[Pasted image 20261127021302.png]]
+![Pasted image 20261127021223](images/Pasted%20image%2020261127021223.png)
+![Pasted image 20261127021302](images/Pasted%20image%2020261127021302.png)
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
 |---|---|---|
@@ -296,4 +296,4 @@ R1(config-if)#
 - [ ] 
 
 ---
-**Previous:** [[Lab 03 - Basic Router Security Configuration 3]] | **Next:** [[Lab 05 - VLAN Configuration]]
+**Previous:** [Lab 03 - Basic Router Security Configuration 3](Lab%2003%20-%20Basic%20Router%20Security%20Configuration%203.md) | **Next:** [Lab 05 - VLAN Configuration](Lab%2005%20-%20VLAN%20Configuration.md)

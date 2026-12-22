@@ -56,4 +56,4 @@ _Paste topology and output screenshots here._
 - [ ] 
 
 ---
-**Previous:** [[Lab 01 - Basic Router Security Configuration 1]] | **Next:** [[Lab 03 - Basic Router Security Configuration 3]]
+**Previous:** [Lab 01 - Basic Router Security Configuration 1](Lab%2001%20-%20Basic%20Router%20Security%20Configuration%201.md) | **Next:** [Lab 03 - Basic Router Security Configuration 3](Lab%2003%20-%20Basic%20Router%20Security%20Configuration%203.md)

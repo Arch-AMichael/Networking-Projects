@@ -82,14 +82,14 @@ no switchport port-security
 no switchport port-security mac-address sticky 
 ```
 ### 🖼️ Picture
-![[Pasted image 20261211172604.png]] 
-![[Pasted image 20261211165918.png]]
+![Pasted image 20261211172604](images/Pasted%20image%2020261211172604.png) 
+![Pasted image 20261211165918](images/Pasted%20image%2020261211165918.png)
 
 
 After Port channel Violation
-![[Pasted image 20261211172541.png]]
+![Pasted image 20261211172541](images/Pasted%20image%2020261211172541.png)
 
-![[Pasted image 20261211172508.png]]
+![Pasted image 20261211172508](images/Pasted%20image%2020261211172508.png)
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
 |---|---|---|
@@ -107,4 +107,4 @@ After Port channel Violation
 - [ ] 
 
 ---
-**Previous:** [[Lab 18 - Port Security (Part 2)]] | **Next:** [[Lab 20 - Review Configuration Lab 1]]
+**Previous:** [Lab 18 - Port Security (Part 2)](Lab%2018%20-%20Port%20Security%20%28Part%202%29.md) | **Next:** [Lab 20 - Review Configuration Lab 1](Lab%2020%20-%20Review%20Configuration%20Lab%201.md)

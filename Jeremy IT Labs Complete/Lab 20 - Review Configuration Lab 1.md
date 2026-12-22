@@ -134,8 +134,8 @@ do show int trunk
 
 ```
 ### 🖼️ Picture
-![[Pasted image 20261211183833.png]]
-![[Pasted image 20261211183823.png]]
+![Pasted image 20261211183833](images/Pasted%20image%2020261211183833.png)
+![Pasted image 20261211183823](images/Pasted%20image%2020261211183823.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -154,4 +154,4 @@ do show int trunk
 - [ ] 
 
 ---
-**Previous:** [[Lab 19 - Port Security (Part 3)]] | **Next:** [[Lab 21 - Review Troubleshooting Lab 1]]
+**Previous:** [Lab 19 - Port Security (Part 3)](Lab%2019%20-%20Port%20Security%20%28Part%203%29.md) | **Next:** [Lab 21 - Review Troubleshooting Lab 1](Lab%2021%20-%20Review%20Troubleshooting%20Lab%201.md)

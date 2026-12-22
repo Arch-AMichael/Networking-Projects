@@ -64,8 +64,8 @@ login local
 transport input telnet
 ```
 ### 🖼️ Picture
-![[Pasted image 20261213233651.png]]
-![[Pasted image 20261213233642.png]]
+![Pasted image 20261213233651](images/Pasted%20image%2020261213233651.png)
+![Pasted image 20261213233642](images/Pasted%20image%2020261213233642.png)
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
 |---|---|---|
@@ -83,4 +83,4 @@ transport input telnet
 - [ ] 
 
 ---
-**Previous:** [[Lab 21 - Review Troubleshooting Lab 1]] | **Next:** [[Lab 23 - SSHVTY Lines]]
+**Previous:** [Lab 21 - Review Troubleshooting Lab 1](Lab%2021%20-%20Review%20Troubleshooting%20Lab%201.md) | **Next:** [Lab 23 - SSHVTY Lines](Lab%2023%20-%20SSHVTY%20Lines.md)

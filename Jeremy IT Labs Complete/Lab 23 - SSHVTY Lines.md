@@ -58,8 +58,8 @@ ip ssh version 2
 access-class 1 in
 ```
 
-![[Pasted image 20261215221827.png]]
-![[Pasted image 20261215222353.png]]
+![Pasted image 20261215221827](images/Pasted%20image%2020261215221827.png)
+![Pasted image 20261215222353](images/Pasted%20image%2020261215222353.png)
 
 
 ```
@@ -73,7 +73,7 @@ login local
 ip ssh version 2
 transport input ssh
 ```
-![[Pasted image 20261215222235.png]]
+![Pasted image 20261215222235](images/Pasted%20image%2020261215222235.png)
 ### ✅ Verification Commands
 ```
 show ip ssh
@@ -146,7 +146,7 @@ login local
 do wr
 ```
 ### 🖼️ Picture
-![[Pasted image 20261217002006.png]]
+![Pasted image 20261217002006](images/Pasted%20image%2020261217002006.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem                                        | Cause         | Fix                                                    |
@@ -169,4 +169,4 @@ do wr
 - [ ] 
 
 ---
-**Previous:** [[Lab 22 - TelnetVTY Lines]] | **Next:** [[Lab 24 - Static Routing (Part 1)]]
+**Previous:** [Lab 22 - TelnetVTY Lines](Lab%2022%20-%20TelnetVTY%20Lines.md) | **Next:** [Lab 24 - Static Routing (Part 1)](Lab%2024%20-%20Static%20Routing%20%28Part%201%29.md)

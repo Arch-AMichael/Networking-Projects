@@ -66,10 +66,10 @@ switchport mode access
 switchport port-security
 ```
 ### 🖼️ Picture
-![[Pasted image 20261211163818.png]]
-![[Pasted image 20261211000043.png]]
+![Pasted image 20261211163818](images/Pasted%20image%2020261211163818.png)
+![Pasted image 20261211000043](images/Pasted%20image%2020261211000043.png)
 
-![[Pasted image 20261211000955.png]]
+![Pasted image 20261211000955](images/Pasted%20image%2020261211000955.png)
 
 
 ### 🔧 Issues & Troubleshooting
@@ -89,4 +89,4 @@ switchport port-security
 - [ ] 
 
 ---
-**Previous:** [[Lab 17 - Port Security (Part 1)]] | **Next:** [[Lab 19 - Port Security (Part 3)]]
+**Previous:** [Lab 17 - Port Security (Part 1)](Lab%2017%20-%20Port%20Security%20%28Part%201%29.md) | **Next:** [Lab 19 - Port Security (Part 3)](Lab%2019%20-%20Port%20Security%20%28Part%203%29.md)

@@ -41,7 +41,7 @@ show running-config | section line con
 
 ### 🖼️ Picture
 _Paste topology and output screenshots here._
-![[Pasted image 20261126134330.png]]
+![Pasted image 20261126134330](images/Pasted%20image%2020261126134330.png)
 
 ----
 ### Running - Config
@@ -160,7 +160,7 @@ end
 -----
 
 ### **Topology**
-![[Pasted image 20261126135722.png|700]]
+<img src="images/Pasted%20image%2020261126135722.png" width="700">
 
 ----
 
@@ -197,4 +197,4 @@ end
 	- **Default Security Behavior:** On many devices, the console line is open by default without a password, whereas VTY lines often reject connections until authentication and transport protocols are configured. Users on [Reddit](https://www.reddit.com/r/Cisco/comments/ob1yu4/vty_verses_console_connection/) agree that VTY sessions are virtual terminal connections over the network via Telnet or SSH, distinct from physical console cable connections
 	
 	---
-	**Previous:** [[Lab 02 - Basic Router Security Configuration 2]] | **Next:** [[Lab 04 - Basic Serial Connection Configuration]]
+	**Previous:** [Lab 02 - Basic Router Security Configuration 2](Lab%2002%20-%20Basic%20Router%20Security%20Configuration%202.md) | **Next:** [Lab 04 - Basic Serial Connection Configuration](Lab%2004%20-%20Basic%20Serial%20Connection%20Configuration.md)

@@ -45,7 +45,7 @@ show mac-address-table
    Because PC1 and PC2 frame hasn't yet been sent through the switches. The switches learn mac address from data being sent through them.
 
 ### 🖼️ Picture
-![[Pasted image 20261206160353.png]]
+![Pasted image 20261206160353](images/Pasted%20image%2020261206160353.png)
 
 
 ### 🔧 Issues & Troubleshooting
@@ -65,4 +65,4 @@ show mac-address-table
 - [ ] 
 
 ---
-**Previous:** [[Lab 16 - Loopback Interface Configuration]] | **Next:** [[Lab 18 - Port Security (Part 2)]]
+**Previous:** [Lab 16 - Loopback Interface Configuration](Lab%2016%20-%20Loopback%20Interface%20Configuration.md) | **Next:** [Lab 18 - Port Security (Part 2)](Lab%2018%20-%20Port%20Security%20%28Part%202%29.md)

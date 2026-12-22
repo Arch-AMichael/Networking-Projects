@@ -58,4 +58,4 @@ _Paste topology and output screenshots here._
 - [ ] 
 
 ---
-**Previous:** [[Lab 04 - Basic Serial Connection Configuration]] | **Next:** [[Lab 06 - VLAN Configuration Trunk Encapsulation]]
+**Previous:** [Lab 04 - Basic Serial Connection Configuration](Lab%2004%20-%20Basic%20Serial%20Connection%20Configuration.md) | **Next:** [Lab 06 - VLAN Configuration Trunk Encapsulation](Lab%2006%20-%20VLAN%20Configuration%20Trunk%20Encapsulation.md)

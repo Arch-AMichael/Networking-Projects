@@ -37,7 +37,7 @@ show running-config | section banner
 - banner motd and banner login
 
 ### 🖼️ Picture
-![[Pasted image 20261202011947.png]]
+![Pasted image 20261202011947](images/Pasted%20image%2020261202011947.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -56,7 +56,7 @@ show running-config | section banner
 - [ ] 
 
 ---
-**Previous:** [[Lab 10 - Local UsernamePassword Database]] | **Next:** [[Lab 12 - Naming VLANs]]
+**Previous:** [Lab 10 - Local UsernamePassword Database](Lab%2010%20-%20Local%20UsernamePassword%20Database.md) | **Next:** [Lab 12 - Naming VLANs](Lab%2012%20-%20Naming%20VLANs.md)
 
 ~~~
 vlan 13

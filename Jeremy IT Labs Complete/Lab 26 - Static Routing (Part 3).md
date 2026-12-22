@@ -36,8 +36,8 @@ show ip route <net>
 - 
 
 ### 🖼️ Picture
-![[Pasted image 20261217015106.png]]
-![[Pasted image 20261217015117.png]]
+![Pasted image 20261217015106](images/Pasted%20image%2020261217015106.png)
+![Pasted image 20261217015117](images/Pasted%20image%2020261217015117.png)
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
 |---|---|---|
@@ -55,4 +55,4 @@ show ip route <net>
 - [ ] 
 
 ---
-**Previous:** [[Lab 25 - Static Routing (Part 2)]] | **Next:** [[Lab 27 - RIP (Part 1)]]
+**Previous:** [Lab 25 - Static Routing (Part 2)](Lab%2025%20-%20Static%20Routing%20%28Part%202%29.md) | **Next:** [Lab 27 - RIP (Part 1)](Lab%2027%20-%20RIP%20%28Part%201%29.md)

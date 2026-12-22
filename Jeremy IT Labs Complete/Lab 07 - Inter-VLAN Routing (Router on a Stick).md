@@ -117,7 +117,7 @@ GigabitEthernet0/1 unassigned YES unset administratively down down
 Vlan1 unassigned YES unset administratively down down
 ```
 ### 🖼️ Picture
-![[Pasted image 20261128225636.png]]
+![Pasted image 20261128225636](images/Pasted%20image%2020261128225636.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem                                                  | Cause                                                                    | Fix                                  |
@@ -136,4 +136,4 @@ Vlan1 unassigned YES unset administratively down down
 - [ ] 
 
 ---
-**Previous:** [[Lab 06 - VLAN Configuration Trunk Encapsulation]] | **Next:** [[Lab 08 - Inter-VLAN Routing (Router on a Stick) - Troubleshooting 1]]
+**Previous:** [Lab 06 - VLAN Configuration Trunk Encapsulation](Lab%2006%20-%20VLAN%20Configuration%20Trunk%20Encapsulation.md) | **Next:** [Lab 08 - Inter-VLAN Routing (Router on a Stick) - Troubleshooting 1](Lab%2008%20-%20Inter-VLAN%20Routing%20%28Router%20on%20a%20Stick%29%20-%20Troubleshooting%201.md)

@@ -34,8 +34,8 @@ show ip route 0.0.0.0
 ```
 
 ### 🖼️ Picture
-![[Pasted image 20261217012103.png]]
-![[Pasted image 20261217014422.png]]
+![Pasted image 20261217012103](images/Pasted%20image%2020261217012103.png)
+![Pasted image 20261217014422](images/Pasted%20image%2020261217014422.png)
 
 ### 📝 Notes 
 #### R1
@@ -105,4 +105,4 @@ ip route 192.168.12.0 255.255.255.0 192.168.24.2
 - [ ] 
 
 ---
-**Previous:** [[Lab 24 - Static Routing (Part 1)]] | **Next:** [[Lab 26 - Static Routing (Part 3)]]
+**Previous:** [Lab 24 - Static Routing (Part 1)](Lab%2024%20-%20Static%20Routing%20%28Part%201%29.md) | **Next:** [Lab 26 - Static Routing (Part 3)](Lab%2026%20-%20Static%20Routing%20%28Part%203%29.md)

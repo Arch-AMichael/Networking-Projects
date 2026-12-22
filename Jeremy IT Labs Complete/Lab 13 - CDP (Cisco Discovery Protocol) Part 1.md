@@ -47,7 +47,7 @@ clock rate <speed>
 - **show cdp interface** is used to view send and hold speeds
 
 ### 🖼️ Picture
-![[Pasted image 20261202234416.png]]
+![Pasted image 20261202234416](images/Pasted%20image%2020261202234416.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -67,4 +67,4 @@ clock rate <speed>
 - [ ] 
 
 ---
-**Previous:** [[Lab 12 - Naming VLANs]] | **Next:** [[Lab 14 - CDP (Cisco Discovery Protocol) Part 2]]
+**Previous:** [Lab 12 - Naming VLANs](Lab%2012%20-%20Naming%20VLANs.md) | **Next:** [Lab 14 - CDP (Cisco Discovery Protocol) Part 2](Lab%2014%20-%20CDP%20%28Cisco%20Discovery%20Protocol%29%20Part%202.md)

@@ -349,7 +349,7 @@ Fa0/1 none
 SW2(config-if)#
 ```
 ### 🖼️ Picture
-![[Pasted image 20261128222920.png]]
+![Pasted image 20261128222920](images/Pasted%20image%2020261128222920.png)
 ### 🔧 Issues & Troubleshooting
 | Problem                                                                                              | Cause                | Fix                                                                   |
 | ---------------------------------------------------------------------------------------------------- | -------------------- | --------------------------------------------------------------------- |
@@ -367,4 +367,4 @@ SW2(config-if)#
 - [ ] 
 
 ---
-**Previous:** [[Lab 05 - VLAN Configuration]] | **Next:** [[Lab 07 - Inter-VLAN Routing (Router on a Stick)]]
+**Previous:** [Lab 05 - VLAN Configuration](Lab%2005%20-%20VLAN%20Configuration.md) | **Next:** [Lab 07 - Inter-VLAN Routing (Router on a Stick)](Lab%2007%20-%20Inter-VLAN%20Routing%20%28Router%20on%20a%20Stick%29.md)

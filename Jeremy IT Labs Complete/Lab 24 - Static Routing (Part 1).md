@@ -73,7 +73,7 @@ do wr
 
 ```
 ### 🖼️ Picture
-![[Pasted image 20261217004622.png]]
+![Pasted image 20261217004622](images/Pasted%20image%2020261217004622.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -92,4 +92,4 @@ do wr
 - [ ] 
 
 ---
-**Previous:** [[Lab 23 - SSHVTY Lines]] | **Next:** [[Lab 25 - Static Routing (Part 2)]]
+**Previous:** [Lab 23 - SSHVTY Lines](Lab%2023%20-%20SSHVTY%20Lines.md) | **Next:** [Lab 25 - Static Routing (Part 2)](Lab%2025%20-%20Static%20Routing%20%28Part%202%29.md)

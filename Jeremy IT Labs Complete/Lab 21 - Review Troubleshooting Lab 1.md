@@ -41,7 +41,7 @@ From PC1 to PC2, PC3 and default  gateway = All failed
 
 1. Router
 	Wrong IP Address for Sub-interfaces 13 and wrong tag for vlan 24!
-	[[Pasted image 20261213000608.png]]![[Pasted image 20261213000907.png]]
+	![Pasted image 20261213000608](images/Pasted%20image%2020261213000608.png)![Pasted image 20261213000907](images/Pasted%20image%2020261213000907.png)
 	**FIX**
 	```
 	config t
@@ -58,7 +58,7 @@ From PC1 to PC2, PC3 and default  gateway = All failed
 
 2. Switch 1
 	Problem with the **Port-Security** connected to PC1
-	![[Pasted image 20261213001708.png]]
+	![Pasted image 20261213001708](images/Pasted%20image%2020261213001708.png)
 	
 	**FIX**
 	```
@@ -74,8 +74,8 @@ From PC1 to PC2, PC3 and default  gateway = All failed
 
 3. Switch 2
 	Wrong VLAN and No Trunk
-	![[Pasted image 20261213004028.png]]
-	![[Pasted image 20261213004113.png]]
+	![Pasted image 20261213004028](images/Pasted%20image%2020261213004028.png)
+	![Pasted image 20261213004113](images/Pasted%20image%2020261213004113.png)
 	
 	**FIX**
 	```
@@ -110,4 +110,4 @@ _Paste topology and output screenshots here._
 - [ ] 
 
 ---
-**Previous:** [[Lab 20 - Review Configuration Lab 1]] | **Next:** [[Lab 22 - TelnetVTY Lines]]
+**Previous:** [Lab 20 - Review Configuration Lab 1](Lab%2020%20-%20Review%20Configuration%20Lab%201.md) | **Next:** [Lab 22 - TelnetVTY Lines](Lab%2022%20-%20TelnetVTY%20Lines.md)

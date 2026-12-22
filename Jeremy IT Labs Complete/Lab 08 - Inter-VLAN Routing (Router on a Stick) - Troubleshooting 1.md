@@ -44,15 +44,15 @@ show vlan brief
 	Correction:
 	The dot1q number for sub interface vlan 24 was wrong, it was 14 instead of 24
 - Sw1 is fine
-  ![[Pasted image 20261130001136.png]]
+  ![Pasted image 20261130001136](images/Pasted%20image%2020261130001136.png)
 	- Vlans are created 13 and 24 and right devices assigned
 	- trunk protocol created and vlans added
 	- interfaces are up
 - Sw2 is fine
-  ![[Pasted image 20261130001057.png]]
+  ![Pasted image 20261130001057](images/Pasted%20image%2020261130001057.png)
 
 ### 🖼️ Picture
-![[Pasted image 20261130000752.png]]
+![Pasted image 20261130000752](images/Pasted%20image%2020261130000752.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem          | Cause                                    | Fix |
@@ -71,4 +71,4 @@ show vlan brief
 - [ ] 
 
 ---
-**Previous:** [[Lab 07 - Inter-VLAN Routing (Router on a Stick)]] | **Next:** [[Lab 09 - Inter-VLAN Routing (Routing on a Stick) - Troubleshooting 2]]
+**Previous:** [Lab 07 - Inter-VLAN Routing (Router on a Stick)](Lab%2007%20-%20Inter-VLAN%20Routing%20%28Router%20on%20a%20Stick%29.md) | **Next:** [Lab 09 - Inter-VLAN Routing (Routing on a Stick) - Troubleshooting 2](Lab%2009%20-%20Inter-VLAN%20Routing%20%28Routing%20on%20a%20Stick%29%20-%20Troubleshooting%202.md)

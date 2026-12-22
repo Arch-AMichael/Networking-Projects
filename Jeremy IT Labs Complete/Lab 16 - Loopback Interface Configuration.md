@@ -68,7 +68,7 @@ interface Loopback0
 A good lab exercise: build a three-router OSPF triangle, give each router a Loopback0, and ping loopback to loopback. Then shut one link and watch the pings keep working over the other path.
 
 ### 🖼️ Picture
-![[Pasted image 20261206153141.png]]
+![Pasted image 20261206153141](images/Pasted%20image%2020261206153141.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -87,4 +87,4 @@ A good lab exercise: build a three-router OSPF triangle, give each router a Loop
 - [ ] 
 
 ---
-**Previous:** [[Lab 15 - System Configuration Dialog]] | **Next:** [[Lab 17 - Port Security (Part 1)]]
+**Previous:** [Lab 15 - System Configuration Dialog](Lab%2015%20-%20System%20Configuration%20Dialog.md) | **Next:** [Lab 17 - Port Security (Part 1)](Lab%2017%20-%20Port%20Security%20%28Part%201%29.md)

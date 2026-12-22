@@ -60,7 +60,7 @@ switchport trunk allowed vlan 13,24
 ```
 
 ### 🖼️ Picture
-![[Pasted image 20261202013211.png]]
+![Pasted image 20261202013211](images/Pasted%20image%2020261202013211.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -79,4 +79,4 @@ switchport trunk allowed vlan 13,24
 - [ ] 
 
 ---
-**Previous:** [[Lab 11 - Message of the Day and Login Banners]] | **Next:** [[Lab 13 - CDP (Cisco Discovery Protocol) Part 1]]
+**Previous:** [Lab 11 - Message of the Day and Login Banners](Lab%2011%20-%20Message%20of%20the%20Day%20and%20Login%20Banners.md) | **Next:** [Lab 13 - CDP (Cisco Discovery Protocol) Part 1](Lab%2013%20-%20CDP%20%28Cisco%20Discovery%20Protocol%29%20Part%201.md)

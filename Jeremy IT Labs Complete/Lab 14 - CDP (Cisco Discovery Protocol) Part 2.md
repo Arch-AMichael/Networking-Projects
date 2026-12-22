@@ -245,7 +245,7 @@ show cdp traffic
 	```
 
 ### 🖼️ Picture
-![[Pasted image 20261202235506.png]]
+![Pasted image 20261202235506](images/Pasted%20image%2020261202235506.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -264,4 +264,4 @@ show cdp traffic
 - [ ] 
 
 ---
-**Previous:** [[Lab 13 - CDP (Cisco Discovery Protocol) Part 1]] | **Next:** [[Lab 15 - System Configuration Dialog]]
+**Previous:** [Lab 13 - CDP (Cisco Discovery Protocol) Part 1](Lab%2013%20-%20CDP%20%28Cisco%20Discovery%20Protocol%29%20Part%201.md) | **Next:** [Lab 15 - System Configuration Dialog](Lab%2015%20-%20System%20Configuration%20Dialog.md)

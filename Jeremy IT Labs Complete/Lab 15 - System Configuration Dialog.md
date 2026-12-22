@@ -271,7 +271,7 @@ R1#
 ```
 
 ### 🖼️ Picture
-![[Pasted image 20261204090838.png]]
+![Pasted image 20261204090838](images/Pasted%20image%2020261204090838.png)
 
 ### 🔧 Issues & Troubleshooting
 | Problem | Cause | Fix |
@@ -290,4 +290,4 @@ R1#
 - [ ] 
 
 ---
-**Previous:** [[Lab 14 - CDP (Cisco Discovery Protocol) Part 2]] | **Next:** [[Lab 16 - Loopback Interface Configuration]]
+**Previous:** [Lab 14 - CDP (Cisco Discovery Protocol) Part 2](Lab%2014%20-%20CDP%20%28Cisco%20Discovery%20Protocol%29%20Part%202.md) | **Next:** [Lab 16 - Loopback Interface Configuration](Lab%2016%20-%20Loopback%20Interface%20Configuration.md)
